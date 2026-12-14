@@ -1,6 +1,6 @@
 # C# iniciando a jornada: Lógica de Programação e Algoritmos
 
-Repositório com exercícios e códigos práticos desenvolvidos durante o curso **C# primeiros passos: Lógica de Programação e Algoritmos**, ministrado pelo instrutor **Nelio Alves**.
+Repositório com exercícios e códigos práticos desenvolvidos durante o curso **C# primeiros passos: Lógica de Programação e Algoritmos**, ministrado pelo instrutor **Nelio Alves** na plataforma **Udemy**
 
 ## Conteúdo do curso
 
